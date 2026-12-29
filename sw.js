@@ -1,6 +1,6 @@
 const PREFIX = 'lop-hoc-vui-';
-const CACHE = PREFIX + 'c62e1a93fb34';
-const FILES = ["./apple-touch-icon.png","./assets/index-BPP9nY6Z.css","./assets/index-BQTJnew-.js","./assets/logo-CVpRflBp.png","./assets/nunito-cyrillic-ext-wght-normal-BEWlk8EW.woff2","./assets/nunito-cyrillic-wght-normal-DJDsJNs-.woff2","./assets/nunito-extra-wght-normal-DbLYSSmU.woff2","./assets/nunito-latin-ext-wght-normal-wlO0L6iO.woff2","./assets/nunito-latin-wght-normal-DSmfDcam.woff2","./assets/nunito-vietnamese-wght-normal-B-BmfDEL.woff2","./favicon.png","./index.html"];
+const CACHE = PREFIX + '68437659da61';
+const FILES = ["./apple-touch-icon.png","./assets/index-BPP9nY6Z.css","./assets/index-BQTJnew-.js","./assets/logo-CVpRflBp.png","./assets/nunito-cyrillic-ext-wght-normal-BEWlk8EW.woff2","./assets/nunito-cyrillic-wght-normal-DJDsJNs-.woff2","./assets/nunito-extra-wght-normal-DbLYSSmU.woff2","./assets/nunito-latin-ext-wght-normal-wlO0L6iO.woff2","./assets/nunito-latin-wght-normal-DSmfDcam.woff2","./assets/nunito-vietnamese-wght-normal-B-BmfDEL.woff2","./index.html"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
